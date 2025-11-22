@@ -1,0 +1,98 @@
+.x{
+    position: fixed;
+    top:0;
+    right: 3px;
+    z-index: 20;
+}
+.content{
+    min-height: 100vh;
+    background-color: #daf2f2;
+    width: 100%;
+    padding-right: 160px;
+}
+.content a{
+    text-decoration: none;
+    display:block;
+}
+.birggercontenar{
+  width: 33%;
+  display: none;
+}
+.birgger{
+    width: 30%;
+     position: fixed;       /* ثابتة في مكانها */
+      top: 0;                /* تبدأ من أعلى الصفحة */
+      right: 0;              /* على الجهة اليمنى */          /* عرض القائمة */
+      height: 100vh;         /* طولها كامل الشاشة */
+      background: #f6f6f6;   /* لون الخلفية */
+      overflow-y: auto;      /* سكرول عمودي عند الحاجة */
+      border-left: 1px solid #ccc;
+      padding: 10px;
+}
+.birgger .main{
+    /* background-color: rgb(88 12 202); */
+    box-shadow: 0px 0px 40px rgb(187, 76, 24);
+    min-height: 9vh;
+    display: flex;
+    align-items: center;
+    padding-right: 20px;
+    margin-top: 100px;
+}
+.birgger div p{
+ box-shadow: 0px 0px 40px rgb(88 12 202);
+    min-height: 9vh;
+    display: flex;
+    align-items: center;
+    padding-right: 20px;
+}
+.birgger ul{
+       display: none;
+}
+.birgger ul li{
+    list-style: none;
+    padding: 0px;
+    display: block;
+    min-height: 7vh;
+    background-color: #10e5ec;
+    border-bottom: 2px red solid;
+    display: flex;
+    align-items: center;
+    padding-right: 20px;
+    justify-content: center;
+    border-radius: 10px;
+ 
+}
+
+.page{
+    font-size: 30px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+
+
+
+
+.content .abo{
+ color:red;
+ line-height: 50px;
+ font-size: larger;
+}
+.content .ekna{
+ color:green;
+ line-height: 50px;
+ font-size: larger;
+}
+.content a{
+    color:black;
+}
+.content p.my{
+    color:blue;
+}
+.content .ftawi a{
+    font-size: larger;
+    display: block;
+    
+}
